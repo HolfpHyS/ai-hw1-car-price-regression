@@ -1,0 +1,7 @@
+-r requirements.txt
+matplotlib==3.10.0
+seaborn==0.13.2
+ydata-profiling==4.18.4
+phik==0.12.5
+ipykernel==6.31.0
+setuptools==80.9.0
